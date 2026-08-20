@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+input_data/
+split_df.py
+demo.py
+.env
+.env.*
+.vscode
